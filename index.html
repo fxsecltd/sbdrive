@@ -69,7 +69,7 @@ html: `<h2>О продукте</h2>
 <p>Решение «Secure Biometric Drive» состоит из приложения и криптоконтейнера на карте памяти microSD (Samsung EVO Plus). Карта вставляется в картридер ноутбука или десктопа, приложение запускается с неё же — без установки и без подключения к интернету.</p>
 <h2>Ключевые возможности</h2>
 <ul>
-<li>Носитель: карта памяти microSD (Samsung EVO Plus) 64/128/256/512/1024/2048 ГБ, либо  FIPS 140-3 сертифицированные SSD-диски. Криптоконтейнер занимает носитель целиком и привязан к чипу памяти; полезный шифрованный диск — 1/2 объёма носителя (AES-256).</li>
+<li>Носитель: карта памяти microSD (Samsung EVO Plus) 64/128/256/512/1024/2048 ГБ, либо FIPS 140-3 сертифицированные SSD-диски. Криптоконтейнер занимает носитель целиком и привязан к чипу памяти; полезный шифрованный диск — 1/2 объёма носителя (AES-256).</li>
 <li>Несколько независимых хранилищ (vault) на одной карте: личные vault сотрудников под индивидуальными паролями и общий vault отдела под общим паролем.</li>
 <li>Доступ определяется фактом расшифровки: чужие файлы не видны даже по именам. Реестра учётных записей нет, и перебор не отличает «неверный пароль» от «чужого хранилища».</li>
 <li>Антиклонирование: контейнер привязан к таймингам чтения конкретного чипа памяти (замер в тактах процессора). Посекторная копия карты не расшифровывается.</li>
@@ -77,16 +77,17 @@ html: `<h2>О продукте</h2>
 <li>Единый режим входа: пароль или лицо (биометрия).</li>
 <li>Аварийное отключение безопасно: журнал с откатом восстанавливает целостное состояние носителя.</li>
 <li>Подключается автоматически как сетевой диск: WebDAV (net use, проводник) или FTP — пароль передаётся автоматически, без ввода; права администратора не требуются.</li>
-<li>Криптография — на сертифицированном провайдере Bouncy Castle  (BC-FIPS) в режиме Approved Mode  FIPS 140-3, с самотестированием при включении (KAT) и контролем целостности модуля.</li>
-<li>Готовность пройти аудит заказчика при закупке крупных партий: предоставляется карта соответствия  FIPS 140-3 с привязкой каждого пункта к номерам строк исходного кода.</li>
+<li>Криптография — на сертифицированном провайдере Bouncy Castle FIPS (BC-FIPS) в режиме Approved Mode FIPS 140-3, с самотестированием при включении (KAT) и контролем целостности модуля.</li>
+<li>Готовность пройти аудит заказчика при закупке крупных партий: предоставляется карта соответствия FIPS 140-3 с привязкой каждого пункта к номерам строк исходного кода.</li>
+<li>Готовность пройти аудит закбпсчика при закупке крупных партий: предоставляется карта соответствия FIPS 140-3 с привязкой каждого пункта к номерам строк исходного кода.</li>
 <li>Журналирование операций в целях восстановления после сбоев.</li></ul>
 <h2>Технические характеристики</h2>
 <table>
 <tr><th>Тип носителя</th><td>карта памяти microSD (Samsung EVO Plus) </td></tr>
-<tr><th>Общий размер</th><td>64/128/256/512/1024/2048 GB (microSD) /  FIPS 140-3 certified SSD</td></tr>
+<tr><th>Общий размер</th><td>64/128/256/512/1024/2048 GB (microSD) / FIPS 140-3 certified SSD</td></tr>
 <tr><th>Полезный объём хранилища</th><td>1/2 of the media size</td></tr>
 <tr><th>Шифрование данных</th><td>AES-256-GCM</td></tr>
-<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Crypto Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
+<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
 <tr><th>Защита пароля</th><td>PBKDF2-SHA512, 262 144 итерации, пароль от 20 символов</td></tr>
 <tr><th>Биометрия</th><td>вход по лицу</td></tr>
 <tr><th>Подключение</th><td>сетевой диск WebDAV + FTP, без прав администратора</td></tr>
@@ -119,16 +120,16 @@ html: `<h2>About the product</h2>
 <li>Single sign-in mode: password or face (biometrics).</li>
 <li>Sudden removal is safe: a journal with rollback restores a consistent media state.</li>
 <li>Connects automatically as a network drive: WebDAV (net use/Explorer) or FTP — the password is passed automatically, no user input; no administrator rights required.</li>
-<li>Cryptography runs on the certified Bouncy Castle  provider (BC-FIPS) in  FIPS 140-3 Approved Mode, with power-up self-tests (KAT) and module integrity checks.</li>
-<li>Ready for a customer audit on large-volume purchases: an  FIPS 140-3 compliance map links every requirement to specific source-code line numbers.</li>
+<li>Cryptography runs on the certified Bouncy Castle FIPS provider (BC-FIPS) in FIPS 140-3 Approved Mode, with power-up self-tests (KAT) and module integrity checks.</li>
+<li>Ready for a customer audit on large-volume purchases: an FIPS 140-3 compliance map links every requirement to specific source-code line numbers.</li>
 <li>Operation logging for crash recovery.</li></ul>
 <h2>Specifications</h2>
 <table>
 <tr><th>Media type</th><td>microSD (Samsung EVO Plus) memory card</td></tr>
-<tr><th>Total size</th><td>64/128/256/512/1024/2048 GB (microSD) /  140-3 certified SSD</td></tr>
+<tr><th>Total size</th><td>64/128/256/512/1024/2048 GB (microSD) / FIPS 140-3 certified SSD</td></tr>
 <tr><th>Usable storage</th><td>1/2 of the media size</td></tr>
 <tr><th>Data encryption</th><td>AES-256-GCM</td></tr>
-<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Crypto Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
+<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
 <tr><th>Password protection</th><td>PBKDF2-SHA512, 262,144 iterations, 20+ character passwords</td></tr>
 <tr><th>Biometrics</th><td>face sign-in</td></tr>
 <tr><th>Mounting</th><td>WebDAV + FTP network drive, no administrator rights</td></tr>
@@ -161,7 +162,7 @@ html: `<h2>À propos du produit</h2>
 <li>Mode de connexion unique : mot de passe ou visage (biométrie).</li>
 <li>Le retrait brutal est sans danger : un journal avec restauration rétablit un état cohérent du support.</li>
 <li>Se connecte automatiquement comme lecteur réseau : WebDAV (net use/Explorateur) ou FTP — le mot de passe est transmis automatiquement, sans saisie ; aucun droit administrateur requis.</li>
-<li>La cryptographie s appuie sur le fournisseur certifié Bouncy Castle  (BC-FIPS) en mode approuvé  FIPS 140-3, avec auto-tests à la mise sous tension (KAT) et contrôle d intégrité du module.</li>
+<li>La cryptographie s appuie sur le fournisseur certifié Bouncy Castle FIPS (BC-FIPS) en mode approuvé FIPS 140-3, avec auto-tests à la mise sous tension (KAT) et contrôle d intégrité du module.</li>
 <li>Prêt pour un audit client lors d'achats en grands volumes : une cartographie de conformité FIPS 140-3 relie chaque exigence aux numéros de lignes du code source.</li>
 <li>Journalisation des opérations pour la récupération après incident.</li></ul>
 <h2>Caractéristiques techniques</h2>
@@ -170,7 +171,7 @@ html: `<h2>À propos du produit</h2>
 <tr><th>Taille totale</th><td>64/128/256/512/1024/2048 GB (microSD) / FIPS 140-3 certified SSD</td></tr>
 <tr><th>Stockage utile</th><td>1/2 of the media size</td></tr>
 <tr><th>Chiffrement des données</th><td>AES-256-GCM</td></tr>
-<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Crypto Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
+<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
 <tr><th>Protection par mot de passe</th><td>PBKDF2-SHA512, 262 144 itérations, mot de passe de 20 caractères minimum</td></tr>
 <tr><th>Biométrie</th><td>connexion par le visage</td></tr>
 <tr><th>Montage</th><td>lecteur réseau WebDAV + FTP, sans droits administrateur</td></tr>
@@ -203,8 +204,8 @@ html: `<h2>Über das Produkt</h2>
 <li>Einheitlicher Anmeldemodus: Kennwort oder Gesicht (Biometrie).</li>
 <li>Plötzliches Entfernen ist gefahrlos: ein Journal mit Rücksetzung stellt einen konsistenten Zustand des Mediums wieder her.</li>
 <li>Verbindet sich automatisch als Netzwerklaufwerk: WebDAV (net use/Explorer) oder FTP — das Kennwort wird automatisch übergeben, ohne Eingabe; keine Administratorrechte nötig.</li>
-<li>Kryptografie läuft über den zertifizierten Anbieter Bouncy Castle  (BC-FIPS) im FIPS 140-3 Approved Mode, mit Selbsttests beim Start (KAT) und Integritätsprüfung des Moduls.</li>
-<li>Bereit für ein Kundenaudit bei Großbestellungen: eine  FIPS 140-3 Compliance-Map verknüpft jede Anforderung mit Zeilennummern des Quellcodes.</li>
+<li>Kryptografie läuft über den zertifizierten Anbieter Bouncy Castle FIPS (BC-FIPS) im FIPS 140-3 Approved Mode, mit Selbsttests beim Start (KAT) und Integritätsprüfung des Moduls.</li>
+<li>Bereit für ein Kundenaudit bei Großbestellungen: eine FIPS 140-3 Compliance-Map verknüpft jede Anforderung mit Zeilennummern des Quellcodes.</li>
 <li>Vorgangsprotokollierung zur Wiederherstellung nach Abstürzen.</li></ul>
 <h2>Technische Daten</h2>
 <table>
@@ -212,7 +213,7 @@ html: `<h2>Über das Produkt</h2>
 <tr><th>Gesamtgröße</th><td>64/128/256/512/1024/2048 GB (microSD) / FIPS 140-3 certified SSD</td></tr>
 <tr><th>Nutzbare Speicherkapazität</th><td>1/2 of the media size</td></tr>
 <tr><th>Datenverschlüsselung</th><td>AES-256-GCM</td></tr>
-<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Crypto Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
+<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
 <tr><th>Kennwortschutz</th><td>PBKDF2-SHA512, 262.144 Iterationen, Kennwort ab 20 Zeichen</td></tr>
 <tr><th>Biometrie</th><td>Anmeldung per Gesicht</td></tr>
 <tr><th>Einbindung</th><td>WebDAV + FTP-Netzlaufwerk, ohne Administratorrechte</td></tr>
@@ -245,7 +246,7 @@ html: `<h2>Sobre el producto</h2>
 <li>Modo único de acceso: contraseña o rostro (biometría).</li>
 <li>La extracción repentina es segura: un diario con reversión restablece un estado consistente del soporte.</li>
 <li>Se monta automáticamente como unidad de red: WebDAV (net use/Explorador) o FTP — la contraseña se pasa automáticamente, sin introducción; no se requieren derechos de administrador.</li>
-<li>La criptografía se ejecuta en el proveedor certificado Bouncy Castle  (BC-FIPS) en modo aprobado FIPS 140-3, con autopruebas al encender (KAT) y verificación de integridad del módulo.</li>
+<li>La criptografía se ejecuta en el proveedor certificado Bouncy Castle FIPS (BC-FIPS) en modo aprobado FIPS 140-3, con autopruebas al encender (KAT) y verificación de integridad del módulo.</li>
 <li>Listo para una auditoría del cliente en compras de grandes volúmenes: un mapa de cumplimiento FIPS 140-3 vincula cada requisito con números de línea del código fuente.</li>
 <li>Registro de operaciones para la recuperación tras fallos.</li></ul>
 <h2>Especificaciones técnicas</h2>
@@ -254,7 +255,7 @@ html: `<h2>Sobre el producto</h2>
 <tr><th>Tamaño total</th><td>64/128/256/512/1024/2048 GB (microSD) / FIPS 140-3 certified SSD</td></tr>
 <tr><th>Almacenamiento útil</th><td>1/2 of the media size</td></tr>
 <tr><th>Cifrado de datos</th><td>AES-256-GCM</td></tr>
-<tr><th>FIPS 140-3</th><td>BC- provider, FIPS Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
+<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
 <tr><th>Protección por contraseña</th><td>PBKDF2-SHA512, 262 144 iteraciones, contraseña de 20 caracteres como mínimo</td></tr>
 <tr><th>Biometría</th><td>acceso por rostro</td></tr>
 <tr><th>Montaje</th><td>unidad de red WebDAV + FTP, sin derechos de administrador</td></tr>
@@ -279,7 +280,7 @@ html: `<h2>Sul prodotto</h2>
 <p>La soluzione Secure Biometric Drive è costituita da un'applicazione e da un contenitore crittografico su una scheda di memoria microSD (Samsung EVO Plus). La scheda si inserisce nel lettore di schede di un laptop o di un desktop e l'applicazione viene eseguita direttamente da essa — senza installazione e senza connessione a Internet.</p>
 <h2>Caratteristiche principali</h2>
 <ul>
-<li>Supporto: scheda di memoria microSD (Samsung EVO Plus) 64/128/256/512/1024/2048 GB, oppure SSD certificati  FIPS 140-3. Il contenitore crittografico occupa tutto il supporto ed è legato al chip di memoria; il disco cifrato utile è 1/2 della dimensione del supporto (AES-256).</li>
+<li>Supporto: scheda di memoria microSD (Samsung EVO Plus) 64/128/256/512/1024/2048 GB, oppure SSD certificati FIPS 140-3. Il contenitore crittografico occupa tutto il supporto ed è legato al chip di memoria; il disco cifrato utile è 1/2 della dimensione del supporto (AES-256).</li>
 <li>Più cassette (vault) indipendenti su una scheda: cassette personali dei dipendenti con password individuali e una cassa comune del reparto con password condivisa.</li>
 <li>L'accesso è determinato esclusivamente dal deciframento riuscito: i file altrui sono invisibili persino per nome. Non esiste un registro degli account e l'enumerazione non distingue una password errata dalla cassa di un altro.</li>
 <li>Anti-clonaggio: il contenitore è vincolato ai tempi di lettura del chip di memoria specifico (misurati in cicli di CPU). Una copia settore per settore della scheda non può essere decifrata.</li>
@@ -287,8 +288,8 @@ html: `<h2>Sul prodotto</h2>
 <li>Modalità di accesso unica: password o volto (biometria).</li>
 <li>La rimozione improvvisa è sicura: un giornale con ripristino riporta il supporto a uno stato coerente.</li>
 <li>Si connette automaticamente come unità di rete: WebDAV (net use/Esplora risorse) o FTP — la password viene passata automaticamente, senza input; non servono diritti di amministratore.</li>
-<li>La crittografia viene eseguita sul provider certificato Bouncy Castle  (BC-FIPS) in modalità approvata FIPS 140-3, con autotest all accensione (KAT) e verifica di integrità del modulo.</li>
-<li>Pronto per un audit del cliente per acquisti di grandi volumi: una mappa di conformità  FIPS 140-3 collega ogni requisito ai numeri di riga del codice sorgente.</li>
+<li>La crittografia viene eseguita sul provider certificato Bouncy Castle FIPS (BC-FIPS) in modalità approvata FIPS 140-3, con autotest all accensione (KAT) e verifica di integrità del modulo.</li>
+<li>Pronto per un audit del cliente per acquisti di grandi volumi: una mappa di conformità FIPS 140-3 collega ogni requisito ai numeri di riga del codice sorgente.</li>
 <li>Registrazione delle operazioni per il ripristino dopo guasti.</li></ul>
 <h2>Specifiche tecniche</h2>
 <table>
@@ -296,7 +297,7 @@ html: `<h2>Sul prodotto</h2>
 <tr><th>Dimensione totale</th><td>64/128/256/512/1024/2048 GB (microSD) / FIPS 140-3 certified SSD</td></tr>
 <tr><th>Archiviazione utile</th><td>1/2 of the media size</td></tr>
 <tr><th>Cifratura dei dati</th><td>AES-256-GCM</td></tr>
-<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Crypto Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
+<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
 <tr><th>Protezione tramite password</th><td>PBKDF2-SHA512, 262.144 iterazioni, password di almeno 20 caratteri</td></tr>
 <tr><th>Biometria</th><td>accesso tramite volto</td></tr>
 <tr><th>Montaggio</th><td>unità di rete WebDAV + FTP, senza diritti di amministratore</td></tr>
@@ -329,8 +330,8 @@ html: `<h2>产品简介</h2>
 <li>统一的登录方式：密码或人脸（生物识别）。</li>
 <li>突然拔出是安全的：带回滚的日志可将介质恢复到一致状态。</li>
 <li>自动作为网络驱动器连接：WebDAV（net use/资源管理器）或 FTP —— 密码自动传入，无需手动输入；无需管理员权限。</li>
-<li>加密功能运行于已认证的 Bouncy Castle  提供程序（BC-），处于 FIPS 140-3 批准模式，包含上电自检（KAT）与模块完整性校验。</li>
-<li>支持大批量采购前的客户审计：提供 FIPS 140-3合规映射，将每项要求对应到具体的源代码行号。</li>
+<li>加密功能运行于已认证的 Bouncy Castle FIPS 提供程序（BC-FIPS），处于 FIPS 140-3 批准模式，包含上电自检（KAT）与模块完整性校验。</li>
+<li>支持大批量采购前的客户审计：提供 FIPS 140-3 合规映射，将每项要求对应到具体的源代码行号。</li>
 <li>操作日志用于故障后恢复。</li></ul>
 <h2>技术规格</h2>
 <table>
@@ -338,7 +339,7 @@ html: `<h2>产品简介</h2>
 <tr><th>总容量</th><td>64/128/256/512/1024/2048 GB (microSD) / FIPS 140-3 certified SSD</td></tr>
 <tr><th>可用存储容量</th><td>1/2 of the media size</td></tr>
 <tr><th>数据加密</th><td>AES-256-GCM</td></tr>
-<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Crypto Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
+<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
 <tr><th>密码保护</th><td>PBKDF2-SHA512，262,144 次迭代，密码不少于 20 个字符</td></tr>
 <tr><th>生物识别</th><td>人脸登录</td></tr>
 <tr><th>挂载方式</th><td>WebDAV + FTP 网络磁盘，无需管理员权限</td></tr>
@@ -380,7 +381,7 @@ html: `<h2>製品について</h2>
 <tr><th>合計容量</th><td>64/128/256/512/1024/2048 GB (microSD) / FIPS 140-3 certified SSD</td></tr>
 <tr><th>利用可能なストレージ</th><td>1/2 of the media size</td></tr>
 <tr><th>データ暗号化</th><td>AES-256-GCM</td></tr>
-<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Crypto Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
+<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
 <tr><th>パスワード保護</th><td>PBKDF2-SHA512、262,144 反復、パスワードは 20 文字以上</td></tr>
 <tr><th>生体認証</th><td>顔によるログイン</td></tr>
 <tr><th>マウント</th><td>WebDAV + FTP ネットワークドライブ、管理者権限不要</td></tr>
