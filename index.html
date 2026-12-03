@@ -112,7 +112,7 @@ html: `<h2>About the product</h2>
 <p>The Secure Biometric Drive solution consists of an application and a crypto-container on a microSD (Samsung EVO Plus) memory card. The card is inserted into the card reader of a laptop or a desktop computer, and the application runs directly from it — no installation and no Internet connection required.</p>
 <h2>Key features</h2>
 <ul>
-<li>Media: microSD memory card (Samsung EVO Plus) 64/128/256/512/1024/2048 GB, or  140-3 certified SSD drives. The crypto-container occupies the whole media and is bound to the memory chip; the usable encrypted disk is 1/2 of the media size (AES-256).</li>
+<li>Media: microSD memory card (Samsung EVO Plus) 64/128/256/512/1024/2048 GB, or FIPS 140-3 certified SSD drives. The crypto-container occupies the whole media and is bound to the memory chip; the usable encrypted disk is 1/2 of the media size (AES-256).</li>
 <li>Several independent vaults on one card: personal employee vaults with individual passwords and a shared department vault with a shared password.</li>
 <li>Access is granted by successful decryption only: other people's files are invisible even by name. There is no account registry, and guessing cannot distinguish a wrong password from someone else's vault.</li>
 <li>Anti-cloning: the container is bound to the read timings of the specific memory chip (measured in CPU cycles). A sector-by-sector copy of the card cannot be decrypted.</li>
@@ -120,8 +120,8 @@ html: `<h2>About the product</h2>
 <li>Single sign-in mode: password or face (biometrics).</li>
 <li>Sudden removal is safe: a journal with rollback restores a consistent media state.</li>
 <li>Connects automatically as a network drive: WebDAV (net use/Explorer) or FTP — the password is passed automatically, no user input; no administrator rights required.</li>
-<li>Cryptography runs on the certified Bouncy Castle  provider (BC-) in  140-3 Approved Mode, with power-up self-tests (KAT) and module integrity checks.</li>
-<li>Ready for a customer audit on large-volume purchases: an  140-3 compliance map links every requirement to specific source-code line numbers.</li>
+<li>Cryptography runs on the certified Bouncy Castle  provider (BC-FIPS) in  FIPS 140-3 Approved Mode, with power-up self-tests (KAT) and module integrity checks.</li>
+<li>Ready for a customer audit on large-volume purchases: an  FIPS 140-3 compliance map links every requirement to specific source-code line numbers.</li>
 <li>Operation logging for crash recovery.</li></ul>
 <h2>Specifications</h2>
 <table>
@@ -129,7 +129,7 @@ html: `<h2>About the product</h2>
 <tr><th>Total size</th><td>64/128/256/512/1024/2048 GB (microSD) /  140-3 certified SSD</td></tr>
 <tr><th>Usable storage</th><td>1/2 of the media size</td></tr>
 <tr><th>Data encryption</th><td>AES-256-GCM</td></tr>
-<tr><th> 140-3</th><td>BC- provider, Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
+<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Crypto Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
 <tr><th>Password protection</th><td>PBKDF2-SHA512, 262,144 iterations, 20+ character passwords</td></tr>
 <tr><th>Biometrics</th><td>face sign-in</td></tr>
 <tr><th>Mounting</th><td>WebDAV + FTP network drive, no administrator rights</td></tr>
@@ -154,7 +154,7 @@ html: `<h2>À propos du produit</h2>
 <p>La solution Secure Biometric Drive se compose d'une application et d'un conteneur cryptographique sur une carte mémoire microSD (Samsung EVO Plus). La carte est insérée dans le lecteur de cartes d un ordinateur portable ou de bureau, et l'application s'exécute directement depuis celle-ci — sans installation ni connexion Internet.</p>
 <h2>Caractéristiques principales</h2>
 <ul>
-<li>Support : carte mémoire microSD (Samsung EVO Plus) 64/128/256/512/1024/2048 Go, ou SSD certifiés  140-3. Le conteneur occupe tout le support et est lié à la puce mémoire ; le disque chiffré utile représente 1/2 de la taille du support (AES-256).</li>
+<li>Support : carte mémoire microSD (Samsung EVO Plus) 64/128/256/512/1024/2048 Go, ou SSD certifiés FIPS 140-3. Le conteneur occupe tout le support et est lié à la puce mémoire ; le disque chiffré utile représente 1/2 de la taille du support (AES-256).</li>
 <li>Plusieurs coffres-forts (vault) indépendants sur une carte : coffres personnels des employés avec mots de passe individuels et coffre commun du département avec un mot de passe partagé.</li>
 <li>L'accès est déterminé uniquement par le déchiffrement réussi : les fichiers d'autrui sont invisibles, même par leur nom. Il n'existe aucun registre de comptes, et l'énumération ne permet pas de distinguer un mot de passe erroné du coffre d'un autre.</li>
 <li>Anti-clonage : le conteneur est lié aux temps de lecture de la puce mémoire spécifique (mesurés en cycles CPU). Une copie secteur par secteur de la carte ne peut pas être déchiffrée.</li>
@@ -162,16 +162,16 @@ html: `<h2>À propos du produit</h2>
 <li>Mode de connexion unique : mot de passe ou visage (biométrie).</li>
 <li>Le retrait brutal est sans danger : un journal avec restauration rétablit un état cohérent du support.</li>
 <li>Se connecte automatiquement comme lecteur réseau : WebDAV (net use/Explorateur) ou FTP — le mot de passe est transmis automatiquement, sans saisie ; aucun droit administrateur requis.</li>
-<li>La cryptographie s appuie sur le fournisseur certifié Bouncy Castle  (BC-) en mode approuvé  140-3, avec auto-tests à la mise sous tension (KAT) et contrôle d intégrité du module.</li>
-<li>Prêt pour un audit client lors d'achats en grands volumes : une cartographie de conformité  140-3 relie chaque exigence aux numéros de lignes du code source.</li>
+<li>La cryptographie s appuie sur le fournisseur certifié Bouncy Castle  (BC-FIPS) en mode approuvé  FIPS 140-3, avec auto-tests à la mise sous tension (KAT) et contrôle d intégrité du module.</li>
+<li>Prêt pour un audit client lors d'achats en grands volumes : une cartographie de conformité FIPS 140-3 relie chaque exigence aux numéros de lignes du code source.</li>
 <li>Journalisation des opérations pour la récupération après incident.</li></ul>
 <h2>Caractéristiques techniques</h2>
 <table>
 <tr><th>Type de support</th><td>carte mémoire microSD (Samsung EVO Plus) </td></tr>
-<tr><th>Taille totale</th><td>64/128/256/512/1024/2048 GB (microSD) /  140-3 certified SSD</td></tr>
+<tr><th>Taille totale</th><td>64/128/256/512/1024/2048 GB (microSD) / FIPS 140-3 certified SSD</td></tr>
 <tr><th>Stockage utile</th><td>1/2 of the media size</td></tr>
 <tr><th>Chiffrement des données</th><td>AES-256-GCM</td></tr>
-<tr><th> 140-3</th><td>BC- provider, Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
+<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Crypto Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
 <tr><th>Protection par mot de passe</th><td>PBKDF2-SHA512, 262 144 itérations, mot de passe de 20 caractères minimum</td></tr>
 <tr><th>Biométrie</th><td>connexion par le visage</td></tr>
 <tr><th>Montage</th><td>lecteur réseau WebDAV + FTP, sans droits administrateur</td></tr>
@@ -196,7 +196,7 @@ html: `<h2>Über das Produkt</h2>
 <p>Die Lösung Secure Biometric Drive besteht aus einer Anwendung und einem Krypto-Container auf einer microSD (Samsung EVO Plus) -Speicherkarte. Die Karte wird in den Kartenleser eines Laptops oder eines Desktop-PCs gesteckt, die Anwendung startet direkt von der Karte — ohne Installation und ohne Internetverbindung.</p>
 <h2>Wesentliche Funktionen</h2>
 <ul>
-<li>Medium: microSD-Speicherkarte (Samsung EVO Plus) 64/128/256/512/1024/2048 GB oder  140-3 zertifizierte SSDs. Der Krypto-Container belegt das gesamte Medium und ist an den Speicherchip gebunden; die nutzbare verschlüsselte Platte umfasst 1/2 der Mediumgröße (AES-256).</li>
+<li>Medium: microSD-Speicherkarte (Samsung EVO Plus) 64/128/256/512/1024/2048 GB oder FIPS 140-3 zertifizierte SSDs. Der Krypto-Container belegt das gesamte Medium und ist an den Speicherchip gebunden; die nutzbare verschlüsselte Platte umfasst 1/2 der Mediumgröße (AES-256).</li>
 <li>Mehrere unabhängige Tresore (Vaults) auf einer Karte: persönliche Vaults der Mitarbeiter mit eigenen Kennwörtern und ein gemeinsamer Abteilungs-Vault mit gemeinsamem Kennwort.</li>
 <li>Der Zugriff ergibt sich ausschließlich aus erfolgreicher Entschlüsselung: Dateien anderer sind selbst namentlich unsichtbar. Es gibt keine Kontenregistrierung, und ein Wörterbuchangriff unterscheidet nicht zwischen „falschem Kennwort" und „fremdem Tresor".</li>
 <li>Anti-Klonierung: Der Container ist an die Lesezeitpunkte des konkreten Speicherchips gebunden (Messung in CPU-Takten). Eine sektorweise Kopie der Karte lässt sich nicht entschlüsseln.</li>
@@ -204,8 +204,8 @@ html: `<h2>Über das Produkt</h2>
 <li>Einheitlicher Anmeldemodus: Kennwort oder Gesicht (Biometrie).</li>
 <li>Plötzliches Entfernen ist gefahrlos: ein Journal mit Rücksetzung stellt einen konsistenten Zustand des Mediums wieder her.</li>
 <li>Verbindet sich automatisch als Netzwerklaufwerk: WebDAV (net use/Explorer) oder FTP — das Kennwort wird automatisch übergeben, ohne Eingabe; keine Administratorrechte nötig.</li>
-<li>Kryptografie läuft über den zertifizierten Anbieter Bouncy Castle  (BC-) im  140-3 Approved Mode, mit Selbsttests beim Start (KAT) und Integritätsprüfung des Moduls.</li>
-<li>Bereit für ein Kundenaudit bei Großbestellungen: eine  140-3 Compliance-Map verknüpft jede Anforderung mit Zeilennummern des Quellcodes.</li>
+<li>Kryptografie läuft über den zertifizierten Anbieter Bouncy Castle  (BC-FIPS) im FIPS 140-3 Approved Mode, mit Selbsttests beim Start (KAT) und Integritätsprüfung des Moduls.</li>
+<li>Bereit für ein Kundenaudit bei Großbestellungen: eine  FIPS 140-3 Compliance-Map verknüpft jede Anforderung mit Zeilennummern des Quellcodes.</li>
 <li>Vorgangsprotokollierung zur Wiederherstellung nach Abstürzen.</li></ul>
 <h2>Technische Daten</h2>
 <table>
@@ -213,7 +213,7 @@ html: `<h2>Über das Produkt</h2>
 <tr><th>Gesamtgröße</th><td>64/128/256/512/1024/2048 GB (microSD) /  140-3 certified SSD</td></tr>
 <tr><th>Nutzbare Speicherkapazität</th><td>1/2 of the media size</td></tr>
 <tr><th>Datenverschlüsselung</th><td>AES-256-GCM</td></tr>
-<tr><th> 140-3</th><td>BC- provider, Approved Mode (KAT self-tests); Cryptography Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
+<tr><th>FIPS 140-3</th><td>BC-FIPS provider, Approved Mode (KAT self-tests); Crypto Officer = manufacturer initialization module: container init + Time-Print PUF binding</td></tr>
 <tr><th>Kennwortschutz</th><td>PBKDF2-SHA512, 262.144 Iterationen, Kennwort ab 20 Zeichen</td></tr>
 <tr><th>Biometrie</th><td>Anmeldung per Gesicht</td></tr>
 <tr><th>Einbindung</th><td>WebDAV + FTP-Netzlaufwerk, ohne Administratorrechte</td></tr>
